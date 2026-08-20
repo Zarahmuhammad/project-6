@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <div class="container">
+
+    <h1>Student Information Form</h1>
+
+    <form>
+        <label for="fullname">Fullname:</label>
+        <input type="text" id="fullname" required placeholder="Enter you fullname">
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" required placeholder="Enter youremail">
+
+        <label for="date of birth">Date Of Birth:</label>
+        <input type="date" id="dob" required>
+
+        <label for="gender">Gender:</label>
+        <select id="gender">
+            <option>Male</option>
+            <option>Female</option>
+            <option>Prefer not to say</option>
+        </select>
+
+        <label for="courses">Courses / Program:</label>
+        <select id="courses">
+            <option>Computer Science</option>
+            <option>Cyber Security</option>
+            <option>Electrical Engineering</option>
+            <option>Software Engineering</option>
+            <option>Architecture</option>
+            <option>Arts</option>
+            <option>Economics</option>
+            <option>Medicine</option>
+            <option>Biology</option>
+            <option>Chemical Engineering</option>
+            <option>Chemistry</option>
+            <option>Mathematics</option>
+            <option>Aerospace Engineering</option>
+            <option>Statistics</option>
+            <option>Informating Communication Engineering</option>
+            <option>Accounting</option>
+            <option>Mechanical Engineering</option>
+            <option>Business Administration</option>
+        </select>
+
+        <label for="year">Year of Study:</label>
+        <div class="radio-group">
+          <input type="radio" name="year"> 1st Year
+          <input type="radio" name="year"> 2nd Year
+          <input type="radio" name="year"> 3rd Year
+          <input type="radio" name="year"> 4th Year
+        </div>  
+
+        <label for="number">Phone Number</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number">
+
+        <div class="checkbox">
+            <label>
+                <input type="checkbox" required> I agree to the Terms & Conditions
+            </label>
+        </div>
+
+        <div class="buttons">
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+
+    </form>
+    </div>
+</body>
+</html>
